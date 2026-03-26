@@ -1,0 +1,17 @@
+{
+	"rounds": [
+		{
+			"name": "Раунд с битыми вопросами",
+			"themes": [
+				{
+					"name": "Тема",
+					"questions": [
+						{ "value": -100, "question": "Отрицательная стоимость", "answer": "Ответ" }
+					]
+				}
+			]
+		}
+	],
+	"catsInPoke": [{ "theme": "", "question": "Вопрос", "answer": "Ответ" }],
+	"finalRound": { "theme": "Финал" }
+}

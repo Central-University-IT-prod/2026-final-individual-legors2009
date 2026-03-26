@@ -1,0 +1,15 @@
+{
+	"rounds": [
+		{
+			"name": "Тестовый раунд",
+			"themes": [
+				{
+					"name": "Тема без вопросов",
+					"questions": []
+				}
+			]
+		}
+	],
+	"catsInPoke": [{ "theme": "Кот", "question": "Вопрос", "answer": "Ответ" }],
+	"finalRound": { "theme": "Финал", "question": "Вопрос", "answer": "Ответ" }
+}

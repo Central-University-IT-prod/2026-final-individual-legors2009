@@ -1,0 +1,143 @@
+{
+	"rounds": [
+		{
+			"name": "Кино раунд",
+			"themes": [
+				{
+					"name": "Марвел",
+					"questions": [
+						{ "value": 100, "question": "Имя Железного Человека.", "answer": "тони старк" },
+						{ "value": 200, "question": "Планета Тора.", "answer": "асгард" },
+						{ "value": 300, "question": "Камень времени — зелёный.", "answer": "камень времени" },
+						{ "value": 400, "question": "Щит Капитана Америки.", "answer": "вибраниум" },
+						{ "value": 500, "question": "Перчатка Таноса.", "answer": "перчатка бесконечности" }
+					]
+				},
+				{
+					"name": "Гарри Поттер",
+					"questions": [
+						{ "value": 100, "question": "Факультет Гарри.", "answer": "гриффиндор" },
+						{ "value": 200, "question": "Эльф с носком.", "answer": "добби" },
+						{ "value": 300, "question": "Заклинание света.", "answer": "люмос" },
+						{ "value": 400, "question": "Крестраж-змея.", "answer": "нагайна" },
+						{ "value": 500, "question": "Директор Хогвартса.", "answer": "дамблдор" }
+					]
+				},
+				{
+					"name": "Звёздные войны",
+					"questions": [
+						{ "value": 100, "question": "Отец Люка.", "answer": "дарт вейдер" },
+						{ "value": 200, "question": "Маленький зелёный мастер.", "answer": "йода" },
+						{ "value": 300, "question": "Планета Люка.", "answer": "татуин" },
+						{ "value": 400, "question": "Оружие джедая.", "answer": "световой меч" },
+						{ "value": 500, "question": "Имперский шагоход.", "answer": "at-at" }
+					]
+				},
+				{
+					"name": "Властелин колец",
+					"questions": [
+						{ "value": 100, "question": "Хоббит с кольцом.", "answer": "фродо" },
+						{ "value": 200, "question": "Серый маг.", "answer": "гэндальф" },
+						{ "value": 300, "question": "Гора вулкан.", "answer": "ородруин" },
+						{ "value": 400, "question": "Эльфийский лучник.", "answer": "леголас" },
+						{ "value": 500, "question": "Злой повелитель.", "answer": "саурон" }
+					]
+				},
+				{
+					"name": "Пираты Карибского моря",
+					"questions": [
+						{ "value": 100, "question": "Капитан Чёрной Жемчужины.", "answer": "джек воробей" },
+						{ "value": 200, "question": "Проклятый корабль.", "answer": "чёрная жемчужина" },
+						{ "value": 300, "question": "Капитан Летучего Голландца.", "answer": "дейви джонс" },
+						{ "value": 400, "question": "Компас Джека.", "answer": "показывает желаемое" },
+						{ "value": 500, "question": "Кракен — это...", "answer": "морское чудовище" }
+					]
+				},
+				{
+					"name": "Матрица",
+					"questions": [
+						{ "value": 100, "question": "Главный герой.", "answer": "нео" },
+						{ "value": 200, "question": "Красная или синяя.", "answer": "таблетка" },
+						{ "value": 300, "question": "Капитан корабля.", "answer": "морфеус" },
+						{ "value": 400, "question": "Агент системы.", "answer": "смит" },
+						{ "value": 500, "question": "Город людей.", "answer": "зион" }
+					]
+				}
+			]
+		},
+		{
+			"name": "Музыка раунд",
+			"themes": [
+				{
+					"name": "Рок",
+					"questions": [
+						{ "value": 200, "question": "Bohemian Rhapsody.", "answer": "queen" },
+						{ "value": 400, "question": "Stairway to Heaven.", "answer": "led zeppelin" },
+						{ "value": 600, "question": "Smells Like Teen Spirit.", "answer": "nirvana" },
+						{ "value": 800, "question": "Back in Black.", "answer": "ac/dc" },
+						{ "value": 1000, "question": "Comfortably Numb.", "answer": "pink floyd" }
+					]
+				},
+				{
+					"name": "Поп",
+					"questions": [
+						{ "value": 200, "question": "Thriller.", "answer": "майкл джексон" },
+						{ "value": 400, "question": "Like a Prayer.", "answer": "мадонна" },
+						{ "value": 600, "question": "Rolling in the Deep.", "answer": "adele" },
+						{ "value": 800, "question": "Bad Guy.", "answer": "billie eilish" },
+						{ "value": 1000, "question": "Blinding Lights.", "answer": "the weeknd" }
+					]
+				},
+				{
+					"name": "Рэп",
+					"questions": [
+						{ "value": 200, "question": "Lose Yourself.", "answer": "eminem" },
+						{ "value": 400, "question": "Hotline Bling.", "answer": "drake" },
+						{ "value": 600, "question": "HUMBLE.", "answer": "kendrick lamar" },
+						{ "value": 800, "question": "99 Problems.", "answer": "jay-z" },
+						{ "value": 1000, "question": "Changes.", "answer": "tupac" }
+					]
+				},
+				{
+					"name": "Классика",
+					"questions": [
+						{ "value": 200, "question": "Лунная соната.", "answer": "бетховен" },
+						{ "value": 400, "question": "Времена года.", "answer": "вивальди" },
+						{ "value": 600, "question": "Лебединое озеро.", "answer": "чайковский" },
+						{ "value": 800, "question": "Реквием.", "answer": "моцарт" },
+						{ "value": 1000, "question": "Болеро.", "answer": "равель" }
+					]
+				},
+				{
+					"name": "Электронная",
+					"questions": [
+						{ "value": 200, "question": "Around the World.", "answer": "daft punk" },
+						{ "value": 400, "question": "Levels.", "answer": "avicii" },
+						{ "value": 600, "question": "Scary Monsters.", "answer": "skrillex" },
+						{ "value": 800, "question": "Strobe.", "answer": "deadmau5" },
+						{ "value": 1000, "question": "Sandstorm.", "answer": "darude" }
+					]
+				},
+				{
+					"name": "Русская",
+					"questions": [
+						{ "value": 200, "question": "Группа крови.", "answer": "кино" },
+						{ "value": 400, "question": "Звезда по имени Солнце.", "answer": "кино" },
+						{ "value": 600, "question": "Всё идёт по плану.", "answer": "гражданская оборона" },
+						{ "value": 800, "question": "Город золотой.", "answer": "аквариум" },
+						{ "value": 1000, "question": "Моя оборона.", "answer": "гражданская оборона" }
+					]
+				}
+			]
+		}
+	],
+	"catsInPoke": [
+		{ "theme": "Мемы", "question": "This is fine — кто сидит?", "answer": "собака" },
+		{ "theme": "Космос", "question": "Разжалованная планета.", "answer": "плутон" }
+	],
+	"finalRound": {
+		"theme": "AI",
+		"question": "Тест для определения мышления машины (1950).",
+		"answer": "тест тьюринга"
+	}
+}
